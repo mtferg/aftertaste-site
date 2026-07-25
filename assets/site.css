@@ -983,6 +983,7 @@
     #faq .faq-inner { position:relative; z-index:1; max-width:44rem; margin:0 auto; padding:0 1.5rem; }
     #faq .faq-header { text-align:center; }
     #faq .section-title { color:#FCF9EF; }
+    #faq .faq-kicker { color:#F3E7BF; opacity:.85; }
     #faq .faq-divider { display:block; width:56px; height:3px; background:#F3E7BF; border-radius:2px; margin:1.1rem auto 0; }
     #faq .faq-lede { color:rgba(252,249,239,.72); font-size:1.02rem; line-height:1.55; margin-top:.9rem; }
     #faq .faq-list { margin-top:2.25rem; }
