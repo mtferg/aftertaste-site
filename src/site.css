@@ -969,3 +969,47 @@
       .story-panel { min-height:96vh; display:flex; align-items:center; padding:2.5rem 0; }
       .panel-inner { width:100%; }
     }
+
+    /* ---- FAQ: theater-program accordion ----
+       Native <details>/<summary> so the section works with JS disabled and
+       inherits keyboard + screen-reader behavior for free. Sits between the
+       cherry CTA and the licorice contact block; the bottom hairline mirrors
+       #contact's so the two dark sections read as separate cards. */
+    #faq { background:#1C1C1C; color:#FCF9EF; position:relative; padding-top:5rem; padding-bottom:5rem; border-bottom:1px solid rgba(252,249,239,.08); }
+    #faq:before { content:""; position:absolute; inset:0; background-image:radial-gradient(circle, rgba(243,231,191,.04) 1px, transparent 1.2px); background-size:7px 7px; pointer-events:none; }
+    #faq .faq-inner { position:relative; z-index:1; max-width:44rem; margin:0 auto; padding:0 1.5rem; }
+    #faq .faq-header { text-align:center; }
+    #faq .section-title { color:#FCF9EF; }
+    #faq .faq-divider { display:block; width:56px; height:3px; background:#F3E7BF; border-radius:2px; margin:1.1rem auto 0; }
+    #faq .faq-lede { color:rgba(252,249,239,.72); font-size:1.02rem; line-height:1.55; margin-top:.9rem; }
+    #faq .faq-list { margin-top:2.25rem; }
+    /* Perforated rules echo the ticket stub in the CTA */
+    #faq .faq-item { border-top:1px dashed rgba(243,231,191,.26); }
+    #faq .faq-item:last-child { border-bottom:1px dashed rgba(243,231,191,.26); }
+    #faq .faq-q { display:flex; align-items:flex-start; justify-content:space-between; gap:1.25rem; padding:1.15rem .25rem; cursor:pointer; list-style:none; font-size:1.02rem; font-weight:600; line-height:1.45; color:#FCF9EF; transition:color 180ms ease; }
+    #faq .faq-q::-webkit-details-marker { display:none; }
+    #faq .faq-q::marker { content:""; }
+    #faq .faq-q:hover { color:#F3E7BF; }
+    #faq .faq-q:focus-visible { outline:2px solid #E3452D; outline-offset:3px; border-radius:2px; }
+    /* Plus that becomes a minus on open */
+    #faq .faq-icon { position:relative; flex:none; width:20px; height:20px; margin-top:.15rem; }
+    #faq .faq-icon:before, #faq .faq-icon:after { content:""; position:absolute; background:#E3452D; border-radius:2px; transition:transform 220ms ease, opacity 220ms ease; }
+    #faq .faq-icon:before { top:50%; left:2px; right:2px; height:2px; margin-top:-1px; }
+    #faq .faq-icon:after { left:50%; top:2px; bottom:2px; width:2px; margin-left:-1px; }
+    #faq .faq-item[open] .faq-icon:after { transform:rotate(90deg); opacity:0; }
+    #faq .faq-a { padding:0 .25rem 1.4rem; color:rgba(252,249,239,.78); font-size:.98rem; line-height:1.65; }
+    #faq .faq-a p { margin:0; }
+    #faq .faq-a p + p { margin-top:.85rem; }
+    #faq .faq-a em { font-style:italic; color:#FCF9EF; }
+    #faq .faq-a a { color:#E3452D; border-bottom:1px solid rgba(227,69,45,.45); transition:color 180ms ease, border-color 180ms ease; }
+    #faq .faq-a a:hover { color:#F3E7BF; border-color:#F3E7BF; }
+    #faq .faq-a a:focus-visible { outline:2px solid #E3452D; outline-offset:3px; border-radius:2px; }
+    @media (prefers-reduced-motion: no-preference) {
+      #faq .faq-item[open] .faq-a { animation:faqReveal 260ms ease both; }
+      @keyframes faqReveal { from { opacity:0; transform:translateY(-4px); } to { opacity:1; transform:none; } }
+    }
+    @media (min-width:768px) {
+      #faq { padding-top:6rem; padding-bottom:6rem; }
+      #faq .faq-q { font-size:1.08rem; padding:1.3rem .25rem; }
+      #faq .faq-a { font-size:1rem; }
+    }
