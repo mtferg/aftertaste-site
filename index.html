@@ -147,7 +147,9 @@
   }
   </script>
 
-  <!-- FAQ rich results -->
+  <!-- FAQ rich results. Mirrors the visible #faq accordion verbatim — Google
+       requires structured data to match on-page content, so any copy edit
+       there has to be made here too. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -155,26 +157,74 @@
     "mainEntity": [
       {
         "@type": "Question",
+        "name": "What's a Tastebud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A Tastebud is someone whose taste you trust (get it?). Friends, critics, or total strangers — the choice is yours. Tastebuds shape your feed and the content ratings you see in the app. We don't have promoted content, sponsored placements, or outside algorithms deciding what's worth your Friday movie night (a sacred time in our opinion). We also support a \"Global\" toggle on feeds and content threads if you want to see what the wider community is up to. It's a good place for discovery, and sometimes it's interesting (and shocking) to see how much the general crowd differs in opinion from your inner circle."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "Is Aftertaste free?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Aftertaste is free to download and use on the App Store and on the web. You can track what you watch, build lists, and follow friends at no cost."
+          "text": "Yes! Totally free to download and use on the App Store and web."
         }
       },
       {
         "@type": "Question",
-        "name": "How is Aftertaste different from algorithmic recommendation apps?",
+        "name": "Does Aftertaste have ads?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Aftertaste is built on the people whose taste you trust instead of an opaque algorithm. You follow friends (your Tastebuds), see their ratings and reviews, and get recommendations informed by real people — not a recommendation engine guessing at your preferences."
+          "text": "Nope! No ads anywhere in Aftertaste. Not even a \"suggested for you\" post hiding in disguise."
         }
       },
       {
         "@type": "Question",
-        "name": "Does Aftertaste work for TV shows as well as movies?",
+        "name": "Does Aftertaste sell my data?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Aftertaste tracks both movies and TV shows, including individual seasons and episodes, so you always know where you left off on a series and can rate or discuss each episode."
+          "text": "No. Selling people's data yucks our yum. The only cookie we use (…yum) is the one that keeps you signed in — no tracking cookies, no analytics cookies, nothing following you around. The full accounting lives in our Privacy Policy."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "So… how do you make money?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We don't! We're actually actively losing money. Aftertaste is a passion project built by four friends. Not that we don't like money... Someday we'd like to make some. Our idea is Pro subscriptions, affiliate links (think signing up for a streaming service through us), and partnerships with local theaters and brands. What we won't do is flood the app with ads, or sell you or your data to anyone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Aftertaste use AI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In exactly one place: a feature called Chef, and it's entirely optional. Everything else — your feed, your scores, what your Tastebuds are saying — all of it is humans and only humans. Chef is a jumping-off point for what to watch next, tuned specifically to your taste. Discovery, discussion, and everything else stays authentically yours."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is Chef?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Chef is our optional recommendation \"kitchen\". It starts by building what we call your \"Taste Profile\" — one that evolves with you, drawn from your watch history and reviews to understand your genre affinities, creative influences, cinematic preferences, and viewing habits. From there you place an \"Order\" — a set of recommendations based on what you're in the mood for, each with a short description, and (more importantly) why it landed on your list. Orders work for groups, too! Everyone's taste is considered (nice), and everyone swipes independently to vote until you land on your watch for the night. Honestly, it's saved our own group from a lot of unnecessary debates and doom scrolling."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Aftertaste do TV as well as movies?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes! Movies and TV, down to individual seasons and episodes — so you always know where you left off in a series, and you can rate or argue about any single season or episode on its own."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I build watchlists with friends?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sure can. Build them solo or invite people in. We've watched shared lists turn into movie clubs, must-watch-before-you-die lists, and fun debates about Oscar noms."
         }
       },
       {
@@ -182,23 +232,7 @@
         "name": "Is there an Android version of Aftertaste?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "An Android version is coming soon. In the meantime, Aftertaste is available on iOS and via the web app at aftertaste.app, which works on any modern browser including mobile."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is Chef in Aftertaste?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Chef is Aftertaste's personal recommendation feature. It learns your taste over time — your genre affinities, creative influences, and what you actually finish — and serves five custom watch recommendations tuned to you or the group you're watching with, each with a clear reason why it fits."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Can I build collaborative watchlists with friends?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. You can build lists solo or invite friends to collaborate in real time — great for road trips, date nights, movie clubs, or sharing themed lists like horror marathons or all-time favorites."
+          "text": "Coming soon. Until then, Aftertaste lives on iOS and on the web at aftertaste.app — which runs in any modern browser, including the one on your Android phone."
         }
       }
     ]
@@ -342,6 +376,7 @@
         <div class="hidden md:flex items-center gap-7 text-[13px] font-medium">
           <a href="#features" class="nav-link">Features</a>
           <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#faq" class="nav-link">FAQ</a>
           <a href="#contact" class="nav-link">Contact</a>
           <a href="https://apps.apple.com/ca/app/aftertaste-movies-tv/id6449655530" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store" class="get-app-badge">
             <img src="assets/App_Store_Download.svg" alt="Download on the App Store" width="135" height="45" loading="eager" decoding="async" />
@@ -363,6 +398,7 @@
         <div class="flex flex-col gap-1 text-[15px] font-medium">
           <a href="#features" class="nav-link py-2">Features</a>
           <a href="#reviews" class="nav-link py-2">Reviews</a>
+          <a href="#faq" class="nav-link py-2">FAQ</a>
           <a href="#contact" class="nav-link py-2">Contact</a>
         </div>
         <a href="https://apps.apple.com/ca/app/aftertaste-movies-tv/id6449655530" target="_blank" rel="noopener noreferrer" aria-label="Download on the App Store" class="get-app-badge mt-4 flex justify-center">
@@ -863,6 +899,95 @@
           </div>
           <span class="ticket-stamp">Admitted</span>
         </aside>
+      </div>
+    </section>
+
+    <!-- FAQ: native <details> accordion so it survives a JS-less load and
+         gets keyboard/AT behavior without a widget. Each item carries an id
+         so individual answers can be linked directly (e.g. #faq-data). The
+         copy here is mirrored into the FAQPage JSON-LD in <head>; edit both
+         together or the structured data goes stale. -->
+    <section id="faq" aria-labelledby="faq-title">
+      <div class="faq-inner">
+        <div class="faq-header">
+          <h2 id="faq-title" class="section-title">FAQ</h2>
+          <span class="faq-divider" aria-hidden="true"></span>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" id="faq-tastebud" open>
+            <summary class="faq-q">What&rsquo;s a Tastebud?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>A Tastebud is someone whose taste you trust (get it?). Friends, critics, or total strangers &mdash; the choice is yours.</p>
+              <p>Tastebuds shape your feed and the content ratings you see in the app. We don&rsquo;t have promoted content, sponsored placements, or outside algorithms deciding what&rsquo;s worth your Friday movie night (a sacred time in our opinion).</p>
+              <p>We also support a &ldquo;Global&rdquo; toggle on feeds and content threads if you want to see what the wider community is up to. It&rsquo;s a good place for discovery, and sometimes it&rsquo;s interesting (and shocking) to see how much the general crowd differs in opinion from your inner circle.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-free">
+            <summary class="faq-q">Is Aftertaste free?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Yes! Totally free to download and use on the App Store and web.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-ads">
+            <summary class="faq-q">Does Aftertaste have ads?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Nope! No ads anywhere in Aftertaste. Not even a &ldquo;suggested for you&rdquo; post hiding in disguise.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-data">
+            <summary class="faq-q">Does Aftertaste sell my data?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>No. Selling people&rsquo;s data yucks our yum. The only cookie we use (&hellip;yum) is the one that keeps you signed in &mdash; no tracking cookies, no analytics cookies, nothing following you around. The full accounting lives in our <a href="privacy.html">Privacy Policy</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-money">
+            <summary class="faq-q">So&hellip; how do you make money?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>We don&rsquo;t! We&rsquo;re actually actively losing money. Aftertaste is a passion project built by four friends. Not that we don&rsquo;t like money... Someday we&rsquo;d like to make some. Our idea is Pro subscriptions, affiliate links (think signing up for a streaming service through us), and partnerships with local theaters and brands. What we won&rsquo;t do is flood the app with ads, or sell you or your data to anyone.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-ai">
+            <summary class="faq-q">Does Aftertaste use AI?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>In exactly one place: a feature called Chef, and it&rsquo;s entirely optional. Everything else &mdash; your feed, your scores, what your Tastebuds are saying &mdash; all of it is humans and only humans. Chef is a jumping-off point for what to watch next, tuned specifically to your taste. Discovery, discussion, and everything else stays authentically yours.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-chef">
+            <summary class="faq-q">What is Chef?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Chef is our optional recommendation &ldquo;kitchen&rdquo;. It starts by building what we call your &ldquo;Taste Profile&rdquo; &mdash; one that evolves with you, drawn from your watch history and reviews to understand your genre affinities, creative influences, cinematic preferences, and viewing habits. From there you place an &ldquo;Order&rdquo; &mdash; a set of recommendations based on what you&rsquo;re in the mood for, each with a short description, and (more importantly) <em>why</em> it landed on your list.</p>
+              <p>Orders work for groups, too! Everyone&rsquo;s taste is considered (nice), and everyone swipes independently to vote until you land on your watch for the night. Honestly, it&rsquo;s saved our own group from a lot of unnecessary debates and doom scrolling.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-tv">
+            <summary class="faq-q">Does Aftertaste do TV as well as movies?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Yes! Movies and TV, down to individual seasons and episodes &mdash; so you always know where you left off in a series, and you can rate or argue about any single season or episode on its own.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-lists">
+            <summary class="faq-q">Can I build watchlists with friends?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Sure can. Build them solo or invite people in. We&rsquo;ve watched shared lists turn into movie clubs, must-watch-before-you-die lists, and fun debates about Oscar noms.</p>
+            </div>
+          </details>
+
+          <details class="faq-item" id="faq-android">
+            <summary class="faq-q">Is there an Android version of Aftertaste?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a">
+              <p>Coming soon. Until then, Aftertaste lives on iOS and on the web at <a href="https://aftertaste.app/">aftertaste.app</a> &mdash; which runs in any modern browser, including the one on your Android phone.</p>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
