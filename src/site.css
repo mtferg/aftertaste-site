@@ -988,6 +988,9 @@
     #faq .faq-item { border-top:1px dashed rgba(243,231,191,.26); }
     #faq .faq-item:last-child { border-bottom:1px dashed rgba(243,231,191,.26); }
     #faq .faq-q { display:flex; align-items:flex-start; justify-content:space-between; gap:1.25rem; padding:1.15rem .25rem; cursor:pointer; list-style:none; font-size:1.02rem; font-weight:600; line-height:1.45; color:#FCF9EF; transition:color 180ms ease; }
+    /* Questions are <h3> for document outline/SEO; they must render exactly as
+       the summary text did, without depending on Tailwind's preflight reset. */
+    #faq .faq-q-text { font:inherit; margin:0; min-width:0; }
     #faq .faq-q::-webkit-details-marker { display:none; }
     #faq .faq-q::marker { content:""; }
     #faq .faq-q:hover { color:#F3E7BF; }
