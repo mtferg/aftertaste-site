@@ -683,14 +683,126 @@
           </div>
         </article>
 
-        <!-- ================= 05 · YOUR UNIQUE TASTE PROFILE ================= -->
-        <article class="story-panel" id="taste-profile" aria-label="Your unique taste profile">
+        <!-- ================= 05 · NEVER LOSE YOUR PLACE ================= -->
+        <article class="story-panel" id="tracking" aria-label="Track every episode">
           <div class="panel-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
             <div class="panel-copy">
+              <h3 class="panel-title">Never lose your <em>place</em>.</h3>
+              <p class="panel-lede">Flip a series to <strong>In&nbsp;Progress</strong>, then slide straight to the season and episode you&rsquo;re on. Everything you&rsquo;re partway through keeps its own progress bar &mdash; so &ldquo;wait, where were we?&rdquo; stops being a question.</p>
+            </div>
+            <div class="panel-stage stage-tracking" aria-hidden="true">
+              <div class="tv-track">
+                <!-- The finished shelf, laid out up front: the hero starts blown
+                     up and centered over it, then shrinks back into slot one. -->
+                <div class="tvt-row">
+                  <div class="tvt-item tvt-hero" data-el="tvt-hero">
+                    <div class="tvt-poster">
+                      <img src="https://image.tmdb.org/t/p/w342/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg" alt="" loading="lazy" width="342" height="513">
+                    </div>
+                    <div class="tvt-name">The Bear</div>
+                    <div class="tvt-mini" data-el="tvt-mini">
+                      <span class="tvt-mini-track"><span class="tvt-mini-fill" style="width:52%"></span></span>
+                      <span class="tvt-mini-label"><span class="tvt-mini-eps">24 / 46 eps &middot; </span><span class="tvt-mini-pct">52%</span></span>
+                    </div>
+                    <!-- Watch-status button replica (Details action row): the
+                         blue-grey "unwatched" glyph cross-fades to the info-blue
+                         more_horiz dots of IN PROGRESS. -->
+                    <div class="tvt-status-wrap">
+                      <div class="tvt-status" data-el="tvt-status">
+                        <span class="tvt-status-btn">
+                          <svg class="tvt-ic tvt-ic--unwatched" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <path d="M8.3 12.4l2.5 2.5 4.4-4.4"></path>
+                            <path d="M5.2 18.8 18.8 5.2"></path>
+                          </svg>
+                          <svg class="tvt-ic tvt-ic--progress" viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="6" cy="12" r="1.9"></circle>
+                            <circle cx="12" cy="12" r="1.9"></circle>
+                            <circle cx="18" cy="12" r="1.9"></circle>
+                          </svg>
+                        </span>
+                        <span class="tvt-status-text">
+                          <span class="tvt-status-word tvt-status-word--unwatched">Unwatched</span>
+                          <span class="tvt-status-word tvt-status-word--progress">In Progress</span>
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tvt-item" data-el="tvt-s1">
+                    <div class="tvt-poster">
+                      <img src="https://image.tmdb.org/t/p/w342/pPHpeI2X1qEd1CS1SeyrdhZ4qnT.jpg" alt="" loading="lazy" width="342" height="513">
+                    </div>
+                    <div class="tvt-name">Severance</div>
+                    <div class="tvt-mini">
+                      <span class="tvt-mini-track"><span class="tvt-mini-fill" style="width:74%"></span></span>
+                      <span class="tvt-mini-label"><span class="tvt-mini-eps">14 / 19 eps &middot; </span><span class="tvt-mini-pct">74%</span></span>
+                    </div>
+                  </div>
+                  <div class="tvt-item" data-el="tvt-s2">
+                    <div class="tvt-poster">
+                      <img src="https://image.tmdb.org/t/p/w342/dmo6TYuuJgaYinXBPjrgG9mB5od.jpg" alt="" loading="lazy" width="342" height="513">
+                    </div>
+                    <div class="tvt-name">The Last of Us</div>
+                    <div class="tvt-mini">
+                      <span class="tvt-mini-track"><span class="tvt-mini-fill" style="width:31%"></span></span>
+                      <span class="tvt-mini-label"><span class="tvt-mini-eps">5 / 16 eps &middot; </span><span class="tvt-mini-pct">31%</span></span>
+                    </div>
+                  </div>
+                  <div class="tvt-item" data-el="tvt-s3">
+                    <div class="tvt-poster">
+                      <img src="https://image.tmdb.org/t/p/w342/5RuZZIouptatjV96BdPmKmRsnGg.jpg" alt="" loading="lazy" width="342" height="513">
+                    </div>
+                    <div class="tvt-name">Slow Horses</div>
+                    <div class="tvt-mini">
+                      <span class="tvt-mini-track"><span class="tvt-mini-fill" style="width:39%"></span></span>
+                      <span class="tvt-mini-label"><span class="tvt-mini-eps">14 / 36 eps &middot; </span><span class="tvt-mini-pct">39%</span></span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- "Your Progress" card replica (TvProgressSummary): overall bar,
+                     episode count, and the two step sliders. -->
+                <div class="tvt-card" data-el="tvt-card">
+                  <div class="tvt-card-head">
+                    <span class="tvt-card-title">Your Progress</span>
+                    <span class="tvt-card-pct" data-el="tvt-pct">0%</span>
+                  </div>
+                  <span class="tvt-bar"><span class="tvt-bar-fill" data-el="tvt-bar"></span></span>
+                  <div class="tvt-eps" data-el="tvt-eps">0 of 46 episodes watched</div>
+                  <div class="tvt-slider">
+                    <span class="tvts-rail tvts-rail--season">
+                      <span class="tvts-fill" data-el="tvt-sfill"></span>
+                      <span class="tvts-thumb" data-el="tvt-sthumb"></span>
+                    </span>
+                    <span class="tvts-val tvts-val--season" data-el="tvt-sval">S1</span>
+                  </div>
+                  <div class="tvt-slider">
+                    <span class="tvts-rail tvts-rail--ep">
+                      <span class="tvts-fill" data-el="tvt-efill"></span>
+                      <span class="tvts-thumb" data-el="tvt-ethumb"></span>
+                    </span>
+                    <span class="tvts-val tvts-val--ep" data-el="tvt-eval">E1</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ================= 06 · YOUR UNIQUE TASTE PROFILE =================
+             HIDDEN FOR NOW (kept in place, may return). To un-hide: remove the
+             hidden/style attributes on the <article> below, and un-comment the
+             "Taste Profile" link in the footer's Explore nav. The panel's GSAP
+             timeline selects '#taste-profile:not([hidden])' so it stays inert
+             while hidden (a pinned ScrollTrigger on a display:none panel would
+             otherwise misbehave). -->
+        <article class="story-panel" id="taste-profile" aria-label="Your unique taste profile" hidden style="display:none">
+          <div class="panel-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+            <div class="panel-copy md:order-2">
               <h3 class="panel-title">Your name in <em>lights</em>.</h3>
               <p class="panel-lede">A living taste profile, built from what you actually watch and finish &mdash; distilled into a title worthy of the marquee. It only gets sharper the more you use it.</p>
             </div>
-            <div class="panel-stage stage-marquee" aria-hidden="true">
+            <div class="panel-stage stage-marquee md:order-1" aria-hidden="true">
               <!-- Taste Profile Marquee replica -->
               <div class="tp-marquee" data-el="marquee">
                 <div class="tp-board">
@@ -717,12 +829,12 @@
           </div>
         </article>
 
-        <!-- ================= 06 · THE FULL MENU ================= -->
+        <!-- ================= 07 · THE FULL MENU ================= -->
         <article class="story-panel story-panel-wide" id="full-menu" aria-label="The full menu">
           <div class="panel-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="panel-copy text-center max-w-3xl mx-auto">
               <h3 class="panel-title">The full <em>menu</em>.</h3>
-              <p class="panel-lede">Trailers, cast, where to stream, episode tracking, badges, threads &mdash; everything else is already on the table.</p>
+              <p class="panel-lede">Trailers, cast, where to stream, watch history, badges, threads &mdash; everything else is already on the table.</p>
             </div>
             <div class="panel-stage stage-menu" aria-hidden="true">
               <div class="menu-collage">
@@ -1084,7 +1196,9 @@
         <h4 id="footer-explore-title">Explore</h4>
         <ul class="footer-links">
           <li><a href="#features">Features</a></li>
+          <!-- Hidden while the Taste Profile panel is hidden; restore together.
           <li><a href="#taste-profile">Taste Profile</a></li>
+          -->
           <li><a href="#reviews">Reviews</a></li>
           <li><a href="https://aftertaste.app/">Web app</a></li>
         </ul>
@@ -1279,27 +1393,118 @@
             .to({}, { duration: 0.7 }); // hold the match on screen through the end of the pin
         }
 
-        // ---- 05 · Taste Profile: marquee rises, neon flickers on ----
-        var p5 = q('#taste-profile');
+        // ---- 05 · Never lose your place: unwatched → in progress → the shelf ----
+        var p5 = q('#tracking');
         if (p5) {
-          var marqueeWrap = p5.querySelector('.tp-marquee');
-          gsap.timeline({ scrollTrigger: panelTrigger(p5, pinned) })
-            .to(p5.querySelector('[data-el="marquee"]'), { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out' })
+          var tvq = function (sel) { return p5.querySelector(sel); };
+          var hero = tvq('[data-el="tvt-hero"]');
+          var status = tvq('[data-el="tvt-status"]');
+          var statusBtn = tvq('.tvt-status-btn');
+          var icUn = tvq('.tvt-ic--unwatched'), icPr = tvq('.tvt-ic--progress');
+          var wdUn = tvq('.tvt-status-word--unwatched'), wdPr = tvq('.tvt-status-word--progress');
+          var card = tvq('[data-el="tvt-card"]');
+          var pctEl = tvq('[data-el="tvt-pct"]'), epsEl = tvq('[data-el="tvt-eps"]');
+          var barFill = tvq('[data-el="tvt-bar"]');
+          var sFill = tvq('[data-el="tvt-sfill"]'), sThumb = tvq('[data-el="tvt-sthumb"]'), sVal = tvq('[data-el="tvt-sval"]');
+          var eFill = tvq('[data-el="tvt-efill"]'), eThumb = tvq('[data-el="tvt-ethumb"]'), eVal = tvq('[data-el="tvt-eval"]');
+          var heroMini = tvq('[data-el="tvt-mini"]');
+          var heroFill = tvq('.tvt-hero .tvt-mini-fill');
+          var shelf = ['tvt-s1', 'tvt-s2', 'tvt-s3'].map(function (n) { return tvq('[data-el="' + n + '"]'); });
+          var shelfFills = shelf.map(function (item) { return item.querySelector('.tvt-mini-fill'); });
+
+          // The row is already laid out in its FINAL state (four equal slots).
+          // The hero just starts blown up and translated to the middle of the
+          // track — percentage transforms, so the choreography stays responsive.
+          var startScale = pinned ? 1.5 : 1.42;
+          var midShift = pinned ? 30 : 22;
+          var midScale = pinned ? 1.32 : 1.18;
+
+          gsap.set(hero, { opacity: 0, y: 30, xPercent: 167, scale: startScale });
+          gsap.set(status, { opacity: 0, y: 12 });
+          gsap.set(card, { opacity: 0, x: 26, y: 0, yPercent: -50 });
+          gsap.set([barFill, sFill, eFill], { opacity: 1, y: 0, width: '0%' });
+          gsap.set([sThumb, eThumb], { opacity: 1, y: 0, left: '0%' });
+          gsap.set([sVal, eVal, pctEl, epsEl], { opacity: 1, y: 0 });
+          gsap.set(heroMini, { opacity: 0, y: 0 });
+          gsap.set([heroFill].concat(shelfFills), { scaleX: 0, transformOrigin: 'left center' });
+          // y:0 clears the shared [data-el] translateY, so the three shelf
+          // posters land on the same baseline as the hero.
+          gsap.set(shelf, { opacity: 0, x: 44, y: 0 });
+          gsap.set([icPr, wdPr], { opacity: 0 });
+
+          // One state object drives every read-out on the card, so the bar, the
+          // percentage, the episode count and the slider labels can never drift.
+          var TOTAL_EPS = 46;
+          var st = { eps: 0, season: 1, ep: 1 };
+          var renderProgress = function () {
+            var watched = Math.round(st.eps);
+            var pct = Math.round((watched / TOTAL_EPS) * 100);
+            pctEl.textContent = pct + '%';
+            epsEl.textContent = watched + ' of ' + TOTAL_EPS + ' episodes watched';
+            barFill.style.width = pct + '%';
+            sVal.textContent = 'S' + Math.round(st.season);
+            eVal.textContent = 'E' + Math.round(st.ep);
+          };
+
+          gsap.timeline({ scrollTrigger: panelTrigger(p5, pinned, pinned ? { end: '+=170%' } : null) })
+            // Beat 1 · a show you haven't started
+            .to(hero, { opacity: 1, y: 0, duration: 0.55, ease: 'power2.out' })
+            .to(status, { opacity: 1, y: 0, duration: 0.35, ease: 'power2.out' }, '-=0.2')
+            .to({}, { duration: 0.35 })
+            // Beat 2 · flip it to In Progress — glyph, wording and colour all turn
+            .to([icUn, wdUn], { opacity: 0, duration: 0.25 })
+            .to([icPr, wdPr], { opacity: 1, duration: 0.3 }, '-=0.12')
+            .to(statusBtn, {
+              borderColor: '#13c8ec', color: '#13c8ec',
+              boxShadow: '0 0 0 5px rgba(19,200,236,.14)', duration: 0.35
+            }, '<')
+            .fromTo(statusBtn, { scale: 1 }, { scale: 1.14, duration: 0.16, yoyo: true, repeat: 1 }, '<')
+            .to({}, { duration: 0.3 })
+            // Beat 3 · the progress card arrives; the sliders set your position
+            .to(hero, { xPercent: midShift, scale: midScale, duration: 0.6, ease: 'power2.inOut' })
+            .to(card, { opacity: 1, x: 0, duration: 0.5, ease: 'power2.out' }, '-=0.32')
+            // season slider → S3 (marks S1–S2 done, lands you at S3 E1 = 19 eps)
+            .to(sFill, { width: '50%', duration: 0.65, ease: 'power2.inOut' }, '+=0.15')
+            .to(sThumb, { left: '50%', duration: 0.65, ease: 'power2.inOut' }, '<')
+            .to(st, { season: 3, eps: 19, duration: 0.65, ease: 'power2.inOut', onUpdate: renderProgress }, '<')
+            // episode slider → E6 within that season (24 of 46)
+            .to(eFill, { width: '55.6%', duration: 0.55, ease: 'power2.inOut' }, '+=0.15')
+            .to(eThumb, { left: '55.6%', duration: 0.55, ease: 'power2.inOut' }, '<')
+            .to(st, { ep: 6, eps: 24, duration: 0.55, ease: 'power2.inOut', onUpdate: renderProgress }, '<')
+            .to({}, { duration: 0.45 }) // hold the filled-in card
+            // Beat 4 · pull back — the card leaves, the poster shrinks into slot one
+            .to(card, { opacity: 0, x: 34, duration: 0.4, ease: 'power2.in' })
+            .to(hero, { xPercent: 0, scale: 1, duration: 0.75, ease: 'power2.inOut' }, '-=0.25')
+            .to(status, { opacity: 0, y: -10, duration: 0.3 }, '<')
+            .to(heroMini, { opacity: 1, duration: 0.3 }, '-=0.3')
+            .to(heroFill, { scaleX: 1, duration: 0.5, ease: 'power2.out' }, '<')
+            // Beat 5 · the rest of the shelf slides in, each with its own bar
+            .to(shelf, { opacity: 1, x: 0, duration: 0.45, stagger: 0.13, ease: 'power2.out' }, '-=0.15')
+            .to(shelfFills, { scaleX: 1, duration: 0.5, stagger: 0.13, ease: 'power2.out' }, '-=0.45')
+            .to({}, { duration: 0.6 }); // hold the finished shelf
+        }
+
+        // ---- 06 · Taste Profile: marquee rises, neon flickers on ----
+        var p6 = q('#taste-profile:not([hidden])');
+        if (p6) {
+          var marqueeWrap = p6.querySelector('.tp-marquee');
+          gsap.timeline({ scrollTrigger: panelTrigger(p6, pinned) })
+            .to(p6.querySelector('[data-el="marquee"]'), { opacity: 1, y: 0, duration: 0.7, ease: 'power2.out' })
             // Light the sign only after the board is fully visible, so the
             // neon flicker-on (ported from the app's TasteProfileMarquee)
             // actually reads as a flicker instead of finishing off-screen.
             .call(function () { if (marqueeWrap) marqueeWrap.classList.add('lit'); })
-            .to([p5.querySelector('[data-el="chip1"]'), p5.querySelector('[data-el="chip2"]'), p5.querySelector('[data-el="chip3"]')],
+            .to([p6.querySelector('[data-el="chip1"]'), p6.querySelector('[data-el="chip2"]'), p6.querySelector('[data-el="chip3"]')],
                 { opacity: 1, y: 0, duration: 0.35, stagger: 0.12, ease: 'back.out(1.7)' }, '+=0.2')
             .to({}, { duration: 0.5 });
         }
 
-        // ---- 06 · The Full Menu: collage assembles from the center ----
-        var p6 = q('#full-menu');
-        if (p6) {
-          var posters = ['mp1', 'mp2', 'mp3', 'mp4'].map(function (n) { return p6.querySelector('[data-el="' + n + '"]'); });
-          var chips = ['mc1', 'mc2', 'mc3', 'mc4', 'mc5', 'mc6'].map(function (n) { return p6.querySelector('[data-el="' + n + '"]'); });
-          gsap.timeline({ scrollTrigger: panelTrigger(p6, pinned) })
+        // ---- 07 · The Full Menu: collage assembles from the center ----
+        var p7 = q('#full-menu');
+        if (p7) {
+          var posters = ['mp1', 'mp2', 'mp3', 'mp4'].map(function (n) { return p7.querySelector('[data-el="' + n + '"]'); });
+          var chips = ['mc1', 'mc2', 'mc3', 'mc4', 'mc5', 'mc6'].map(function (n) { return p7.querySelector('[data-el="' + n + '"]'); });
+          gsap.timeline({ scrollTrigger: panelTrigger(p7, pinned) })
             .to(posters, { opacity: 1, y: 0, duration: 0.55, stagger: 0.1, ease: 'power2.out' })
             .to(chips, { opacity: 1, y: 0, duration: 0.4, stagger: 0.09, ease: 'back.out(1.6)' }, '-=0.25')
             .to({}, { duration: 0.5 });
