@@ -789,8 +789,14 @@
           </div>
         </article>
 
-        <!-- ================= 06 · YOUR UNIQUE TASTE PROFILE ================= -->
-        <article class="story-panel" id="taste-profile" aria-label="Your unique taste profile">
+        <!-- ================= 06 · YOUR UNIQUE TASTE PROFILE =================
+             HIDDEN FOR NOW (kept in place, may return). To un-hide: remove the
+             hidden/style attributes on the <article> below, and un-comment the
+             "Taste Profile" link in the footer's Explore nav. The panel's GSAP
+             timeline selects '#taste-profile:not([hidden])' so it stays inert
+             while hidden (a pinned ScrollTrigger on a display:none panel would
+             otherwise misbehave). -->
+        <article class="story-panel" id="taste-profile" aria-label="Your unique taste profile" hidden style="display:none">
           <div class="panel-inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 md:gap-16 items-center">
             <div class="panel-copy md:order-2">
               <h3 class="panel-title">Your name in <em>lights</em>.</h3>
@@ -1190,7 +1196,9 @@
         <h4 id="footer-explore-title">Explore</h4>
         <ul class="footer-links">
           <li><a href="#features">Features</a></li>
+          <!-- Hidden while the Taste Profile panel is hidden; restore together.
           <li><a href="#taste-profile">Taste Profile</a></li>
+          -->
           <li><a href="#reviews">Reviews</a></li>
           <li><a href="https://aftertaste.app/">Web app</a></li>
         </ul>
@@ -1477,7 +1485,7 @@
         }
 
         // ---- 06 · Taste Profile: marquee rises, neon flickers on ----
-        var p6 = q('#taste-profile');
+        var p6 = q('#taste-profile:not([hidden])');
         if (p6) {
           var marqueeWrap = p6.querySelector('.tp-marquee');
           gsap.timeline({ scrollTrigger: panelTrigger(p6, pinned) })
